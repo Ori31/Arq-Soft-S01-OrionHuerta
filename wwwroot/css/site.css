@@ -1,0 +1,88 @@
+
+:root {
+    --bg-dark: #050505;
+    --navi-green: #00ff41;
+    --wired-blur: rgba(0, 255, 65, 0.2);
+    --shadow-red: #3a0000;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: #a0a0a0;
+    font-family: 'Consolas', 'Courier New', monospace;
+    margin-bottom: 60px;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.3) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+    background-size: 100% 3px, 3px 100%;
+    background-color: var(--bg-dark);
+}
+
+header, .navbar {
+    background: #111 !important;
+    border-bottom: 2px solid #222;
+    box-shadow: 0 0 15px var(--shadow-red);
+}
+
+.navbar-brand, .nav-link {
+    color: var(--navi-green) !important;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 0 5px var(--navi-green);
+}
+
+.container main div {
+    background: rgba(10, 10, 10, 0.8) !important;
+    border: 1px solid #333;
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+h1, .display-4 {
+    color: #fff;
+    text-shadow: 2px 0 var(--glitch-red), -2px 0 #00fff2;
+    font-weight: bold;
+    text-transform: lowercase; 
+}
+
+.form-control {
+    background-color: #000;
+    border: 1px solid var(--navi-green);
+    color: var(--navi-green);
+    border-radius: 0;
+}
+
+.btn-primary {
+    background-color: transparent;
+    border: 1px solid var(--navi-green);
+    color: var(--navi-green);
+    border-radius: 0;
+    transition: 0.3s;
+}
+
+    .btn-primary:hover {
+        background-color: var(--navi-green);
+        color: #000;
+        box-shadow: 0 0 20px var(--navi-green);
+    }
+
+@keyframes flicker {
+    0% {
+        opacity: 0.97;
+    }
+
+    5% {
+        opacity: 0.95;
+    }
+
+    10% {
+        opacity: 0.9;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+main {
+    animation: flicker 0.1s infinite;
+}
